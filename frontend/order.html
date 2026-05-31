@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Cassava - Cassava Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        :root {
+            --primary-red: #e74c3c;
+            --primary-yellow: #f39c12;
+            --primary-black: #1a1a1a;
+            --light-bg: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-black) 100%);">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html" style="font-size: 1.8rem;">
+                <i class="fas fa-leaf"></i> Cassava Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="index.html#why-us">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="index.html#how-it-works">How It Works</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover active" href="#">Order</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-3" style="background: var(--light-bg);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: var(--primary-red);">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Order Cassava</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="py-5" style="background: linear-gradient(135deg, rgba(231, 76, 60, 0.05) 0%, rgba(243, 156, 18, 0.05) 100%);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div data-aos="fade-up">
+                        <h1 class="text-center mb-2 fw-bold" style="color: var(--primary-black);">Order Fresh Cassava</h1>
+                        <p class="text-center mb-5 text-muted">Fill in your details below and place your cassava order. Minimum order: 500 TSH</p>
+
+                        <div class="glass-effect p-5 rounded-4" style="backdrop-filter: blur(10px);">
+                            <form id="orderForm">
+                                <!-- Full Name -->
+                                <div class="mb-4">
+                                    <label for="customerName" class="form-label fw-bold">Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control form-control-lg smooth-input" id="customerName" name="customer_name" placeholder="Enter your full name" required>
+                                    <div class="invalid-feedback d-block mt-2" id="nameError"></div>
+                                </div>
+
+                                <!-- Phone Number -->
+                                <div class="mb-4">
+                                    <label for="phoneNumber" class="form-label fw-bold">Phone Number <span class="text-danger">*</span></label>
+                                    <input type="tel" class="form-control form-control-lg smooth-input" id="phoneNumber" name="phone_number" placeholder="+255 654 321 098" required>
+                                    <div class="invalid-feedback d-block mt-2" id="phoneError"></div>
+                                </div>
+
+                                <!-- Email Address -->
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-bold">Email Address (Optional)</label>
+                                    <input type="email" class="form-control form-control-lg smooth-input" id="email" name="email" placeholder="your@email.com">
+                                    <div class="invalid-feedback d-block mt-2" id="emailError"></div>
+                                </div>
+
+                                <!-- Delivery Location -->
+                                <div class="mb-4">
+                                    <label for="deliveryLocation" class="form-label fw-bold">Delivery Location <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control form-control-lg smooth-input" id="deliveryLocation" name="delivery_location" placeholder="Where will you be found?" required>
+                                    <small class="text-muted">Be specific: building, room, landmark, etc.</small>
+                                    <div class="invalid-feedback d-block mt-2" id="locationError"></div>
+                                </div>
+
+                                <!-- Amount in TSH -->
+                                <div class="mb-4">
+                                    <label for="amountTsh" class="form-label fw-bold">Amount in TSH <span class="text-danger">*</span></label>
+                                    <div class="input-group input-group-lg">
+                                        <span class="input-group-text" style="background: linear-gradient(135deg, var(--primary-yellow), var(--primary-red)); color: white; border: none;">
+                                            <i class="fas fa-coins"></i>
+                                        </span>
+                                        <input type="number" class="form-control smooth-input" id="amountTsh" name="amount_tsh" placeholder="500" min="500" step="100" required>
+                                    </div>
+                                    <small class="text-muted d-block mt-2">Minimum: 500 TSH</small>
+                                    <div class="invalid-feedback d-block mt-2" id="amountError"></div>
+                                </div>
+
+                                <!-- Order Note -->
+                                <div class="mb-4">
+                                    <label for="orderNote" class="form-label fw-bold">Additional Notes (Optional)</label>
+                                    <textarea class="form-control smooth-input" id="orderNote" name="order_note" rows="4" placeholder="Any special instructions or preferences?" style="resize: vertical;"></textarea>
+                                </div>
+
+                                <!-- Payment Info -->
+                                <div class="alert alert-info glass-effect d-flex align-items-center mb-4" role="alert">
+                                    <i class="fas fa-info-circle me-3" style="font-size: 1.5rem; color: var(--primary-red);"></i>
+                                    <div>
+                                        <strong>Payment Method:</strong> CASH ONLY upon delivery. No online payment required.
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-lg fw-bold smooth-hover-btn" style="background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); color: white; border: none; border-radius: 12px; padding: 0.75rem;">
+                                        <i class="fas fa-paper-plane me-2"></i> Place Order
+                                    </button>
+                                </div>
+
+                                <p class="text-center text-muted mt-4 small">By placing an order, you agree to our Terms & Conditions</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div class="modal fade" id="confirmationModal" tabindex="-1" backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-effect" style="border: none; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
+                <div class="modal-header" style="border: none; background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow));">
+                    <h5 class="modal-title fw-bold text-white">
+                        <i class="fas fa-clipboard-check me-2"></i> Confirm Your Order
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="order-summary">
+                        <p class="mb-3"><strong>Customer Name:</strong> <span id="summaryName"></span></p>
+                        <p class="mb-3"><strong>Phone Number:</strong> <span id="summaryPhone"></span></p>
+                        <p class="mb-3"><strong>Email:</strong> <span id="summaryEmail"></span></p>
+                        <p class="mb-3"><strong>Delivery Location:</strong> <span id="summaryLocation"></span></p>
+                        <p class="mb-3"><strong>Amount:</strong> <span id="summaryAmount"></span> TSH</p>
+                        <p class="mb-3"><strong>Notes:</strong> <span id="summaryNote" style="font-style: italic;">None</span></p>
+                    </div>
+                    <div class="alert alert-warning mt-4" role="alert">
+                        <i class="fas fa-exclamation-triangle me-2"></i> <strong>Payment:</strong> Cash upon delivery
+                    </div>
+                </div>
+                <div class="modal-footer" style="border: none;">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-2"></i> Cancel
+                    </button>
+                    <button type="button" class="btn fw-bold" id="confirmBtn" style="background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); color: white;">
+                        <i class="fas fa-check me-2"></i> Confirm Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" backdrop="static" keyboard="false">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-effect" style="border: none; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px);">
+                <div class="modal-body text-center p-5">
+                    <div class="success-animation mb-4">
+                        <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--primary-red); animation: bounce 1s infinite;"></i>
+                    </div>
+                    <h4 class="fw-bold mb-3">Order Submitted Successfully!</h4>
+                    <p class="text-muted mb-4">
+                        Your cassava order has been sent successfully.<br>
+                        <strong>Wait for admin confirmation.</strong>
+                    </p>
+                    <div class="alert alert-info" role="alert">
+                        <small><strong>Order ID:</strong> <span id="orderId"></span></small>
+                    </div>
+                    <p class="text-muted small">You will be contacted at your phone number for delivery confirmation.</p>
+                    <button type="button" class="btn fw-bold mt-4" style="background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); color: white;" onclick="window.location.href='index.html'">
+                        <i class="fas fa-home me-2"></i> Back to Home
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true, // Optional: ensures the animation only happens once
+            duration: 800 // Optional: animation duration in milliseconds
+        });
+    </script>
+    <script src="js/validation.js"></script>
+    <script src="js/order.js"></script>
+</body>
+</html>

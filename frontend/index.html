@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassava Hub - Fresh Cassava Delivered Easily</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        :root {
+            --primary-red: #e74c3c;
+            --primary-yellow: #f39c12;
+            --primary-black: #1a1a1a;
+            --light-bg: #f8f9fa;
+            --dark-text: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loadingAnimation" class="loading-container">
+        <div class="loading-content">
+            <div class="food-image-loader">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Fresh Food" class="food-img">
+                <div class="image-overlay"></div>
+            </div>
+            <div class="spinner-wrapper">
+                <div class="spinner">
+                    <div class="double-bounce1"></div>
+                    <div class="double-bounce2"></div>
+                </div>
+            </div>
+            <p class="loading-text">Loading Cassava Hub...</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-black) 100%);">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="#home" style="font-size: 1.8rem;">
+                <i class="fas fa-leaf"></i> Cassava Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="#why-us">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="#how-it-works">How It Works</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link smooth-hover" href="#faq">FAQ</a></li>
+                  
+            </div>
+            <!-- Admin Link -->
+         
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-vh-100 d-flex align-items-center justify-content-center overflow-hidden" style="background: linear-gradient(135deg, var(--primary-red) 0%, var(--primary-yellow) 50%, var(--primary-black) 100%); position: relative;">
+        <div class="animated-background"></div>
+        <div class="container text-center text-white position-relative z-3" data-aos="fade-up">
+            <h1 class="display-3 fw-bold mb-4 hero-title" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: slideInDown 1s ease;">
+                Fresh Cassava Delivered Easily
+            </h1>
+            <p class="lead mb-5 hero-subtitle" style="font-size: 1.3rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.3); animation: slideInUp 1s ease 0.2s both;">
+                Order cassava starting from only <span class="fw-bold" style="color: var(--primary-yellow);">500 TSH</span> and get it delivered to your location
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="400">
+                <a href="order.html" class="btn btn-warning btn-lg fw-bold px-5 smooth-hover-btn" style="color: var(--primary-black); border-radius: 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); transform: translateY(0); transition: all 0.3s ease;">
+                    <i class="fas fa-shopping-cart me-2"></i> Order Now
+                </a>
+                <a href="#why-us" class="btn btn-outline-light btn-lg fw-bold px-5 smooth-hover-btn" style="border-radius: 50px; border-width: 2px;">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        <div class="position-absolute bottom-0 w-100" style="height: 100px; background: linear-gradient(to bottom, transparent, var(--light-bg)); z-index: 2;"></div>
+    </section>
+
+    <!-- Cassava Products Slideshow Section -->
+    <section id="product-slideshow" class="py-5" style="background: linear-gradient(135deg, rgba(231, 76, 60, 0.05), rgba(243, 156, 18, 0.03)); position: relative; overflow: hidden;">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">
+                <i class="fas fa-images me-2" style="color: var(--primary-red);"></i>Our Cassava Products
+            </h2>
+            
+            <div class="slideshow-wrapper" data-aos="fade-up" data-aos-delay="100">
+                <div class="slideshow-container position-relative">
+                    <!-- Slides -->
+                    <div class="slides-wrapper">
+                        <div class="slide fade-slide" style="display: block;">
+                            <div class="slide-content">
+                                <div class="row align-items-center g-4">
+                                    <div class="col-lg-6">
+                                        <div class="slide-image-container">
+                                            <img src="../frontend/assets/images/1.jpg" alt="Fresh Cassava Roots" class="slide-image">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="slide-info">
+                                            <h3 class="fw-bold mb-3" style="color: var(--primary-red); font-size: 2rem;">Fresh Cassava Roots</h3>
+                                            <p class="lead mb-4">Premium quality cassava roots harvested fresh daily from our trusted farm partners.</p>
+                                            <ul class="feature-list-slide mb-4">
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> 100% Natural & Organic</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Harvested Daily</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Rich in Carbohydrates</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Perfect for Cooking</li>
+                                            </ul>
+                                            <button class="btn btn-warning btn-lg fw-bold smooth-hover-btn">
+                                                <i class="fas fa-shopping-cart me-2"></i> Order Now - From 500 TSH
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide fade-slide">
+                            <div class="slide-content">
+                                <div class="row align-items-center g-4">
+                                    <div class="col-lg-6">
+                                        <div class="slide-image-container">
+                                            <img src="../frontend/assets/images/2.jpg" alt="Cassava Chips" class="slide-image">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="slide-info">
+                                            <h3 class="fw-bold mb-3" style="color: var(--primary-red); font-size: 2rem;">Cassava Chips</h3>
+                                            <p class="lead mb-4">Crispy and delicious cassava chips - a perfect snack for the whole family.</p>
+                                            <ul class="feature-list-slide mb-4">
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Crispy & Crunchy</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Lightly Salted</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Convenient Packaging</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> No Artificial Additives</li>
+                                            </ul>
+                                            <button class="btn btn-warning btn-lg fw-bold smooth-hover-btn">
+                                                <i class="fas fa-shopping-cart me-2"></i> Order Now - From 800 TSH
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide fade-slide">
+                            <div class="slide-content">
+                                <div class="row align-items-center g-4">
+                                    <div class="col-lg-6">
+                                        <div class="slide-image-container">
+                                            <img src="../frontend/assets/images/3.jpg" alt="Cassava Fries" class="slide-image">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="slide-info">
+                                            <h3 class="fw-bold mb-3" style="color: var(--primary-red); font-size: 2rem;">Cassava Fries</h3>
+                                            <p class="lead mb-4">Golden, crispy cassava fries that make the perfect side dish or standalone snack.</p>
+                                            <ul class="feature-list-slide mb-4">
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Golden & Crispy</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Pre-fried & Ready</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Perfect Size Cuts</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Family Portions</li>
+                                            </ul>
+                                            <button class="btn btn-warning btn-lg fw-bold smooth-hover-btn">
+                                                <i class="fas fa-shopping-cart me-2"></i> Order Now - From 1000 TSH
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slide fade-slide">
+                            <div class="slide-content">
+                                <div class="row align-items-center g-4">
+                                    <div class="col-lg-6">
+                                        <div class="slide-image-container">
+                                            <img src="../frontend/assets/images/4.jpg" alt="Cassava Flour" class="slide-image">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="slide-info">
+                                            <h3 class="fw-bold mb-3" style="color: var(--primary-red); font-size: 2rem;">Cassava Flour</h3>
+                                            <p class="lead mb-4">Fine, nutritious cassava flour - perfect for baking and cooking gluten-free meals.</p>
+                                            <ul class="feature-list-slide mb-4">
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Gluten-Free</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Fine Texture</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> High in Fiber</li>
+                                                <li><i class="fas fa-check" style="color: var(--primary-red);"></i> Versatile Use</li>
+                                            </ul>
+                                            <button class="btn btn-warning btn-lg fw-bold smooth-hover-btn">
+                                                <i class="fas fa-shopping-cart me-2"></i> Order Now - From 1200 TSH
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <button class="slide-btn prev-slide" id="prevSlide" title="Previous product">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slide-btn next-slide" id="nextSlide" title="Next product">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Slide Indicators -->
+                    <div class="slide-indicators">
+                        <span class="indicator active" onclick="currentSlide(1)"></span>
+                        <span class="indicator" onclick="currentSlide(2)"></span>
+                        <span class="indicator" onclick="currentSlide(3)"></span>
+                        <span class="indicator" onclick="currentSlide(4)"></span>
+                    </div>
+                </div>
+
+                <!-- Auto-play Toggle -->
+                <div class="slideshow-controls text-center mt-4">
+                    <button id="autoplayToggle" class="btn btn-sm btn-outline-secondary">
+                        <i class="fas fa-pause me-2"></i> Pause Auto-play
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cassava Wheel Interface 
+    <section id="cassava-wheel" class="py-5" style="background: linear-gradient(135deg, rgba(231, 76, 60, 0.08), rgba(243, 156, 18, 0.06));" >
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="glass-effect p-4 rounded-4">
+                        <h2 class="fw-bold mb-3">Cassava Crisp Wheel</h2>
+                        <p class="mb-4">Spin our food-style cassava wheel to discover a tasty cassava crisp option and explore fresh menu ideas.</p>
+                        <div class="wheel-summary mb-4">
+                            <p class="mb-2 text-muted">Selected item</p>
+                            <div class="wheel-summary-card p-3 rounded-4 shadow-sm">
+                                <h5 id="wheelResult" class="mb-1 fw-bold">Ready to roll</h5>
+                                <p class="mb-0 text-muted">Tap the button and let the food wheel choose your cassava crisp favorite.</p>
+                                <p class="mt-3 mb-0 text-muted small">
+                                    <strong>Favorite:</strong> <span id="favoriteLabel">None yet</span>
+                                </p>
+                            </div>
+                        </div>
+                        <button id="spinWheelBtn" class="btn btn-lg btn-warning fw-bold smooth-hover-btn" style="width: 100%;">
+                            <i class="fas fa-drumstick-bite me-2"></i> Spin the Cassava Wheel
+                        </button>
+                        <button id="favoriteBtn" class="btn btn-lg btn-outline-dark fw-bold smooth-hover-btn mt-3" style="width: 100%;" disabled>
+                            <i class="fas fa-heart me-2"></i> Save as Favorite
+                        </button>
+                        <div class="mt-4">
+                            <h6 class="fw-bold">Why use the wheel?</h6>
+                            <ul class="ps-3">
+                                <li>Fun and interactive food selector</li>
+                                <li>Explore cassava crisp and snack ideas</li>
+                                <li>Perfect for quick inspiration before ordering</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="wheel-stage shadow-lg rounded-circle p-4 mx-auto position-relative glass-effect" style="max-width: 520px;">
+                        <div class="wheel-pointer position-absolute top-0 start-50 translate-middle-x text-center text-white">
+                            <div class="pointer-triangle"></div>
+                            <i class="fas fa-arrow-down fa-2x"></i>
+                        </div>
+                        <div class="food-wheel mx-auto" id="foodWheel">
+                            <div class="wheel-item wheel-item-1" data-label="Cassava Crisp">
+                                <span>Cassava Crisp</span>
+                                <i class="fas fa-cookie-bite"></i>
+                            </div>
+                            <div class="wheel-item wheel-item-2" data-label="Cassava Chips">
+                                <span>Cassava Chips</span>
+                                <i class="fas fa-pepper-hot"></i>
+                            </div>
+                            <div class="wheel-item wheel-item-3" data-label="Spicy Cassava">
+                                <span>Spicy Cassava</span>
+                                <i class="fas fa-hot-pepper"></i>
+                            </div>
+                            <div class="wheel-item wheel-item-4" data-label="Sweet Cassava">
+                                <span>Sweet Cassava</span>
+                                <i class="fas fa-mug-hot"></i>
+                            </div>
+                            <div class="wheel-item wheel-item-5" data-label="Cassava Fries">
+                                <span>Cassava Fries</span>
+                                <i class="fas fa-french-fries"></i>
+                            </div>
+                            <div class="wheel-item wheel-item-6" data-label="Fresh Cassava">
+                                <span>Fresh Cassava</span>
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                        </div>
+                        <div class="wheel-center-overlay position-absolute top-50 start-50 translate-middle text-center rounded-circle glass-effect">
+                            <div class="wheel-center-label fw-bold">Food<br>Wheel</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Order by Price Section -->
+    <section id="order-by-price" class="py-5" style="background: linear-gradient(135deg, rgba(231, 76, 60, 0.04), #fff 60%);">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-7" data-aos="fade-up">
+                    <div class="glass-effect p-4 rounded-4">
+                        <h2 class="fw-bold mb-3">Order Cassava by Price</h2>
+                        <p class="mb-4">Choose the price package that fits your needs and proceed to order instantly. Every 100 TSH gives you 1 kg of fresh cassava.</p>
+                        <div class="row g-3 mb-4" id="pricePackageContainer">
+                            <div class="col-sm-6">
+                                <button type="button" class="price-package-card w-100" data-amount="500">
+                                    <div class="package-label">Starter</div>
+                                    <div class="package-price">500 TSH</div>
+                                    
+                                </button>
+                            </div>
+                            <div class="col-sm-6">
+                                <button type="button" class="price-package-card w-100" data-amount="1000">
+                                    <div class="package-label">Family</div>
+                                    <div class="package-price">1000 TSH</div>
+                                   
+                                </button>
+                            </div>
+                            <div class="col-sm-6">
+                                <button type="button" class="price-package-card w-100" data-amount="1500">
+                                    <div class="package-label">Large</div>
+                                    <div class="package-price">1500 TSH</div>
+                                  
+                                </button>
+                            </div>
+                            <div class="col-sm-6">
+                                <button type="button" class="price-package-card w-100" data-amount="2000">
+                                    <div class="package-label">Bulk</div>
+                                    <div class="package-price">2000 TSH</div>
+                                   
+                                </button>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column flex-md-row align-items-stretch gap-3">
+                            <div class="selected-package-card p-4 rounded-4">
+                                <div class="text-muted small">Selected package</div>
+                                <div id="selectedPriceLabel" class="fw-bold fs-4">No package selected</div>
+                                
+                            </div>
+                            <button id="quickOrderBtn" type="button" class="btn btn-warning btn-lg fw-bold w-100" disabled>
+                                <i class="fas fa-arrow-right me-2"></i> Continue to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5" data-aos="fade-up">
+                    <div class="glass-effect p-4 rounded-4 text-center" style="min-height: 360px; display: flex; flex-direction: column; justify-content: center; gap: 1.5rem;">
+                        <div class="order-price-hero rounded-4" style="height: 240px; display:flex; align-items:center; justify-content:center; background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); color: white;">
+                            <div>
+                                <i class="fas fa-hand-holding-dollar fa-3x mb-3"></i>
+                                <h5 class="fw-bold">Quick Price Ordering</h5>
+                                <p class="mb-0">Pick a price, steer your order, and let our team prepare fresh cassava for you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cassava Images Section -->
+    <section class="py-5" style="background: var(--light-bg);">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Our Premium Cassava</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cassava-card glass-effect smooth-card">
+                        <div class="cassava-image-placeholder" style="height: 250px; background: linear-gradient(135deg, #e74c3c, #f39c12); display: flex; align-items: center; justify-content: center; font-size: 4rem; border-radius: 15px; margin-bottom: 15px;">
+                            <i class="fas fa-leaf" style="color: rgba(255,255,255,0.3);"></i>
+                        </div>
+                        <h4 class="fw-bold">Fresh Quality</h4>
+                        <p>Harvested fresh daily from trusted local farms</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cassava-card glass-effect smooth-card">
+                        <div class="cassava-image-placeholder" style="height: 250px; background: linear-gradient(135deg, #f39c12, #1a1a1a); display: flex; align-items: center; justify-content: center; font-size: 4rem; border-radius: 15px; margin-bottom: 15px;">
+                            <i class="fas fa-shipping-fast" style="color: rgba(255,255,255,0.3);"></i>
+                        </div>
+                        <h4 class="fw-bold">Fast Delivery</h4>
+                        <p>Quick and reliable delivery to your location</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cassava-card glass-effect smooth-card">
+                        <div class="cassava-image-placeholder" style="height: 250px; background: linear-gradient(135deg, #1a1a1a, #e74c3c); display: flex; align-items: center; justify-content: center; font-size: 4rem; border-radius: 15px; margin-bottom: 15px;">
+                            <i class="fas fa-money-bill-wave" style="color: rgba(255,255,255,0.3);"></i>
+                        </div>
+                        <h4 class="fw-bold">Best Prices</h4>
+                        <p>Affordable prices from 500 TSH upwards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Why Choose Cassava Hub?</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="feature-list">
+                        <div class="feature-item mb-4">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); width: 60px; height: 60px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin-bottom: 15px;">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h5 class="fw-bold">Quality Guaranteed</h5>
+                            <p>100% fresh cassava sourced from certified local farms</p>
+                        </div>
+                        <div class="feature-item mb-4">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--primary-yellow), var(--primary-black)); width: 60px; height: 60px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin-bottom: 15px;">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <h5 class="fw-bold">Fast Delivery</h5>
+                            <p>Same-day delivery to most locations in the city</p>
+                        </div>
+                        <div class="feature-item mb-4">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--primary-black), var(--primary-red)); width: 60px; height: 60px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin-bottom: 15px;">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <h5 class="fw-bold">Affordable Prices</h5>
+                            <p>Best market rates starting from just 500 TSH</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon" style="background: linear-gradient(135deg, var(--primary-red), var(--primary-black)); width: 60px; height: 60px; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin-bottom: 15px;">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h5 class="fw-bold">100% Secure</h5>
+                            <p>Cash on delivery - no online payment required</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div style="background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); height: 400px; border-radius: 20px; box-shadow: 0 20px 60px rgba(231, 76, 60, 0.3); display: flex; align-items: center; justify-content: center; color: white; font-size: 5rem;">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-5" style="background: var(--light-bg);">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">How It Works</h2>
+            <div class="row">
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="0">
+                    <div class="text-center step-card">
+                        <div class="step-number">1</div>
+                        <h5 class="fw-bold mt-3 mb-3">Order Online</h5>
+                        <p>Fill in your details and specify the amount of cassava you need</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center step-card">
+                        <div class="step-number">2</div>
+                        <h5 class="fw-bold mt-3 mb-3">Confirmation</h5>
+                        <p>Our team verifies and confirms your order within minutes</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center step-card">
+                        <div class="step-number">3</div>
+                        <h5 class="fw-bold mt-3 mb-3">Prepare</h5>
+                        <p>We pack your fresh cassava with care for delivery</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center step-card">
+                        <div class="step-number">4</div>
+                        <h5 class="fw-bold mt-3 mb-3">Delivery</h5>
+                        <p>Receive at your location and pay in cash - simple!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">What Our Customers Say</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-card glass-effect p-4 rounded-4 h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                        </div>
+                        <p class="mb-4">"Best cassava I've ever ordered! Fresh, quality, and delivered on time. Highly recommended!"</p>
+                        <div class="d-flex align-items-center">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">JK</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">John Kipchoge</h6>
+                                <small class="text-muted">Dar es Salaam</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card glass-effect p-4 rounded-4 h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                        </div>
+                        <p class="mb-4">"Super convenient! I can order from my phone and have cassava at my place. Love it!"</p>
+                        <div class="d-flex align-items-center">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-yellow), var(--primary-black)); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">SM</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Sarah Mwangi</h6>
+                                <small class="text-muted">Arusha</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card glass-effect p-4 rounded-4 h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                            <i class="fas fa-star" style="color: var(--primary-yellow);"></i>
+                        </div>
+                        <p class="mb-4">"Affordable, reliable, and they deliver exactly what they promise. A+ service!"</p>
+                        <div class="d-flex align-items-center">
+                            <div style="width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary-black), var(--primary-red)); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; margin-right: 15px;">PK</div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Peter Kamau</h6>
+                                <small class="text-muted">Moshi</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5" style="background: var(--light-bg);">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Frequently Asked Questions</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item border-0 mb-3 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the minimum order amount?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-body" data-bs-parent="#faqAccordion">
+                                The minimum order amount is 500 TSH. You can order any amount above this.
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 mb-3 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    How long does delivery take?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-body" data-bs-parent="#faqAccordion">
+                                We offer same-day delivery to most locations. Delivery typically takes 2-4 hours after order confirmation.
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 mb-3 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Do you deliver to all areas?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-body" data-bs-parent="#faqAccordion">
+                                We currently deliver to major areas in the city. Specify your location during order, and we'll confirm if we can deliver.
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 mb-3 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    What is the payment method?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-body" data-bs-parent="#faqAccordion">
+                                We only accept CASH payment upon delivery. No online payment or mobile money required.
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 mb-3 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Can I cancel my order?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-body" data-bs-parent="#faqAccordion">
+                                Yes, you can cancel orders before they're confirmed by admin. Contact us immediately for cancellation.
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 glass-effect rounded-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                    Is your cassava fresh?
+                                </button>
+                            </h2>
+                            <div id="faq6" class="accordion-body" data-bs-parent="#faqAccordion">
+                                Absolutely! All our cassava is harvested fresh daily from certified local farms and delivered within hours.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">Get In Touch</h2>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="contact-card glass-effect p-4 rounded-3">
+                        <div class="contact-icon mb-3" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-red), var(--primary-yellow)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin: 0 auto;">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h6 class="fw-bold">Phone</h6>
+                        <p>+255 784 755 007</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card glass-effect p-4 rounded-3">
+                        <div class="contact-icon mb-3" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-yellow), var(--primary-black)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin: 0 auto;">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h6 class="fw-bold">Email</h6>
+                        <p>kisanga203@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card glass-effect p-4 rounded-3">
+                        <div class="contact-icon mb-3" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-black), var(--primary-red)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin: 0 auto;">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h6 class="fw-bold">Location</h6>
+                        <p>Dar es Salaam, Tanzania</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5" style="background: linear-gradient(135deg, var(--primary-black) 0%, var(--primary-red) 100%); color: white;">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3"><i class="fas fa-leaf"></i> Cassava Hub</h5>
+                    <p>Fresh cassava delivered right to your door. Quality, speed, and affordability guaranteed.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-light smooth-hover" style="text-decoration: none;">Home</a></li>
+                        <li><a href="#why-us" class="text-light smooth-hover" style="text-decoration: none;">Why Us</a></li>
+                        <li><a href="#how-it-works" class="text-light smooth-hover" style="text-decoration: none;">How It Works</a></li>
+                        <li><a href="order.html" class="text-light smooth-hover" style="text-decoration: none;">Order Now</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#faq" class="text-light smooth-hover" style="text-decoration: none;">FAQ</a></li>
+                        <li><a href="#contact" class="text-light smooth-hover" style="text-decoration: none;">Contact Us</a></li>
+                        <li><a href="#" class="text-light smooth-hover" style="text-decoration: none;">Privacy Policy</a></li>
+                        <li><a href="#" class="text-light smooth-hover" style="text-decoration: none;">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                 
+                    <h6 class="fw-bold mb-2 mt-3">Follow Us</h6>
+                    <a href="#" class="text-light me-3 smooth-hover"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-light me-3 smooth-hover"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light me-3 smooth-hover"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center pt-3">
+                <p class="mb-0">&copy; 2026 Cassava Hub. All rights reserved. | Fresh Cassava Delivered Easily</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+    <!-- Sticky Order Button -->
+    <a href="order.html" class="sticky-order-btn" title="Click to order now!">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Order Now</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
